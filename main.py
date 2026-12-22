@@ -8,6 +8,9 @@ LINE = (
     "is empty, and my black ink refuses to travel alone."
 )
 
+# Brief gate: exactly one line, 160 characters or fewer, no quotes.
+assert "\n" not in LINE and len(LINE) <= 160, "entry breaks the brief gate"
+
 
 def write_entry(out):
     """Write the line to `out`; if it is a directory, write inside it."""
